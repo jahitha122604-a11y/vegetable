@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+           
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 20px;
+        }
+        .otp-inputs input {
+            width: 40px;
+            height: 40px;
+            font-size: 20px;
+            text-align: center;
+            margin: 0 5px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: rgb(8, 118, 118);
+            border: none;
+            border-radius: 10px;
+        }
+          .login-cont{
+            background: linear-gradient(to right, #a5f1f1, #07757a);
+            width: 700px;
+            height: 600px;
+            border-radius: 20px;
+        }
+         .frs-car{
+            display: flex;
+            gap: 10px;
+            padding: 3rem;
+            margin-left: 12rem;
+        }
+        .verfy{
+            margin-left: 12rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-cont">
+
+<!-- Image -->
+     <div class="frs-car">
+    <img src="images/logo.png" alt="Fresh Cart Logo">
+    <h1>Fresh Cart</h1>
+       </div>
+       <div class="verfy">
+    <h1>OTP Verification</h1>
+    <p>Please enter the OTP sent to your mobile number:</p>
+
+    <div class="otp-inputs">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+    </div>
+
+    <a href="loginsucc.html"><button id="resend-btn">Resend OTP</button></a>
+    </div>
+</div>
+
+</body>
+</html>
+

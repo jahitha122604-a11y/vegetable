@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!--bootstrap link-->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+<nav class="navbar">
+  <!-- Left: Logo -->
+  <div class="nav-logo">
+    <img src="images/logo.png">
+    <h2>Fresh Cart</h2>
+  </div>
+
+  <!-- Center: Search -->
+  <div class="nav-search">
+    <input type="text" placeholder="Search for products, brand and more.....">
+  </div>
+
+  <!-- Right: Icons + Login -->
+  <div class="nav-actions">
+    <a href="account.html"><i class="bi bi-person-circle"></i></a>
+    <a href="cartown.html"><i class="bi bi-cart3"></i></a>
+    <a href="login.html"><button class="login-bbt">Login</button></a>
+  </div>
+</nav><br>
+<!---->
+<section>
+    <div class="accountt">
+        <p>My Account</p>
+        <p>My Wishlist</p>
+    </div>
+</section>
+
+<div class="acc-container">
+
+    <!-- LEFT SIDE -->
+    <div class="sidebar">
+        <div class="username">
+            <img src="images/john.png" style="border-radius: 50%;">
+            <p>johndew<br>johndeo@gmail.com</p>
+        </div>
+
+        <div class="menu">
+            <a href="account.html"><i class="fas fa-user"></i> Profile</a>
+            <a href="saveaddress.html"><i class="fas fa-map-marker-alt"></i> Address</a>
+            <a href="order.html"><i class="fas fa-box"></i> Orders</a>
+            <a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a>
+            <a href="set.html"><i class="fas fa-cog"></i> Settings</a>
+        </div>
+    </div>
+
+      <!-- RIGHT SIDE -->
+
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <div class="product-card">
+       <img src="images/egg.png">
+       <div class="content">
+        <p>K.K.P.eggs</p>
+        <p>12 Quantity</p>
+        <p>Rs.80.99</p>
+        <button class="add">Add to Cart</button>
+       </div>
+      </div>
+    </div>
+    <div class="col">
+     <div class="product-card">
+        <span class="discount">25% OFF</span>
+       <img src="images/milk.png">
+       <div class="content">
+        <p>Organic Milk</p>
+        <p>1 Liter</p>
+        <p>Rs.50.99</p>
+        <button class="add">Add to Cart</button>
+       </div>
+      </div>
+    </div>
+    <div class="col">
+     <div class="product-card">
+       <img src="images/gramflour.png">
+       <div class="content">
+        <p>Gram Flour</p>
+        <p>500g bunch</p>
+        <p>Rs.50.99</p>
+        <button class="add">Add to Cart</button>
+       </div>
+      </div>
+    </div>
+  </div>
+</div><br>
+</div>
+ <div>
+        <button class="log">Logout</button>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
+

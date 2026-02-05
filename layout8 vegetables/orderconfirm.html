@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Confirmed</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .order-container {
+        background: #26eded;
+        width: 700px;
+        height: 500px;
+        padding: 30px 20px;
+        text-align: center;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .order-container h2 {
+        margin-bottom: 10px;
+        color: #333;
+    }
+
+    .order-container p {
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 40px;
+    }
+
+    .btn {
+        flex: 1;
+        padding: 12px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .continue {
+        background: #13d4e1;
+        color: #fffefe;
+        margin-left: 13rem;
+        padding: 10px;
+        border: none;
+    }
+
+    .track {
+        background: #ffffff;
+        color: #181111;
+        border: 1px solid rgb(15, 136, 149);
+        padding: 10px;
+    }
+
+    .continue:hover {
+        background: #1bbfd5;
+    }
+
+    .track:hover {
+        background: #37cbe1;
+    }
+
+    .tick {
+        font-size: 68px;
+        color: #4CAF50;
+        background-color:#a0f2a2 ;
+        border-radius: 50%;
+        width: 70px;
+      margin-left: 20rem;
+        
+    }
+</style>
+</head>
+<body>
+
+<div class="order-container">
+    <div class="tick">✔</div>
+    <h2>Order Confirmed</h2>
+    <p>Thank you for your purchase! Your order has been placed successfully.</p>
+<br><br>
+     <div class="buttons">
+        <a href="index.html"><button class="btn continue">Continue Shopping</button></a>
+        <a><button class="btn track">Track Order</button></a>
+    </div>
+</div>
+
+
+</body>
+</html>
+
